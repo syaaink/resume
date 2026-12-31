@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device width, initial scale=1.0">
+	<title>Damia Personal Website</title>
+	<link rel="stylesheet"href="style.css">
+</head>
+
+<body id="top">
+	<header>
+		<h2>Damia Syakirah</h2>
+
+		<nav>
+			<a href="index.html">Home</a>
+			<a href="biodata.html">Biodata</a>
+			<a href="experience.html">Experience</a>
+			<a href="education.html">Education</a>
+			<a href="family.html">Family</a>
+			<a href="gallery.html">Gallery</a>
+			<a href="contact.html">Contact</a>
+		</nav>
+	</header>
+
+	<main>
+
+		<div class="clock-section">
+			<p>⏲︎TODAY'S MOMENT</p>
+			<h2 id="digital-clock">00:00:00</h2>
+			<h3 id="today-date"></h3>
+		</div>
+
+		<div class="music-player">
+			<p>♫ A Little Music for You</p>
+			<audio controls>
+				<source src="loml.mp3"type="audio/mp3">
+				</audio>
+			</div>
+
+		<section class="hero-section">
+
+			<div class="hero-text">
+
+				<p class="hero-label">
+					WELCOME TO MY PERSONAL SPACE
+				</p>
+
+				<h1>
+					Hello, I'm <span> Damia</span>
+				</h1>
+
+			<h2>A Student, A Dreamer & A Creative Soul</h2>
+
+			<p class="hero-description">
+				Hello, Welcome to my personal portfolio! 
+				This is where I share my background, education, experiences and the little things that make me who I am. 
+			</p>
+
+			<p>
+				Feel free to explore and get to know me better!
+			</p>
+
+        <div class="hero-image">
+        	<div class="lace-frame">
+        	<img src="profile.jpg"
+        	alt="Damia's Profile Picture"
+        	usemap="#profilemap">
+
+        	<map name="profilemap">
+        		<area shape="default"
+        		href="biodata.html"
+        		alt="Explore my biodata">
+
+        	</map>
+        </div>
+
+			<div class="hero-buttons">
+				<a href="biodata.html" class="btn-primary">
+					Explore My Profile
+				</a>
+
+				<a href="gallery.html" class="btn-secondary">
+					View My Gallery
+				</a>
+			</div>
+
+		</div>
+
+		</section>
+
+		<section class="video-section">
+			<p class="video-label">MY LITTLE WORLD</p>
+			<h2>A Glimpse of My Life</h2>
+
+			<p class="video-description">
+				Little moments and meaningful memories that make my life special.
+			</p>
+
+			<div class="video-container">
+
+				<div class="video-card">
+						<video controls>
+							<source src="video 1.mp4"type="video/mp4">
+							</video>
+
+							<h3>About Me</h3>
+						<p>A little glimpse of myself.</p>
+						</div>
+					</div>
+	</main>
+
+	<footer>
+		<p>&copy;2026 Damia. All Rights Reserved.</p>
+		<p>Personal Website | Designed by Damia</p>
+		<p>This website is created and maintained by Damia</p>
+	</footer>
+
+	
+<script>
+function updateClock() {
+
+    const now = new Date();
+
+    const time = now.toLocaleTimeString("en-GB", {
+        timeZone: "Asia/Kuala_Lumpur",
+        hour12: false
+    });
+
+    const date = new Date().toLocaleDateString("en-MY", {
+        timeZone: "Asia/Kuala_Lumpur",
+        weekday: "long",
+        day: "numeric",
+        month: "long",
+        year: "numeric"
+    });
+
+    document.getElementById("digital-clock").innerHTML = time;
+    document.getElementById("today-date").innerHTML = date;
+}
+
+updateClock();
+setInterval(updateClock, 1000);
+</script>
+
+<a href="#top" class="back-to-top">↑</a>
+</body>
+</html>
